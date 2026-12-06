@@ -1,0 +1,488 @@
+comp,season,round,club,pl_pos,opp_league,pts,group
+EL,2011/12,Group stage,Fulham,9.0,Other,1,7th or lower
+EL,2011/12,Group stage,Stoke,14.0,Other,1,7th or lower
+EL,2011/12,Group stage,Birmingham,,Other,0,Outside PL
+EL,2011/12,Group stage,Tottenham,4.0,Other,1,Top 6 finish
+EL,2011/12,Group stage,Tottenham,4.0,Other,3,Top 6 finish
+EL,2011/12,Group stage,Stoke,14.0,Other,3,7th or lower
+EL,2011/12,Group stage,Birmingham,,Other,3,Outside PL
+EL,2011/12,Group stage,Fulham,9.0,Other,3,7th or lower
+EL,2011/12,Group stage,Tottenham,4.0,Other,3,Top 6 finish
+EL,2011/12,Group stage,Stoke,14.0,Other,3,7th or lower
+EL,2011/12,Group stage,Fulham,9.0,Other,0,7th or lower
+EL,2011/12,Group stage,Birmingham,,Other,3,Outside PL
+EL,2011/12,Group stage,Tottenham,4.0,Other,0,Top 6 finish
+EL,2011/12,Group stage,Fulham,9.0,Other,3,7th or lower
+EL,2011/12,Group stage,Birmingham,,Other,1,Outside PL
+EL,2011/12,Group stage,Stoke,14.0,Other,3,7th or lower
+EL,2011/12,Group stage,Birmingham,,Other,0,Outside PL
+EL,2011/12,Group stage,Tottenham,4.0,Other,0,Top 6 finish
+EL,2011/12,Group stage,Fulham,9.0,Other,0,7th or lower
+EL,2011/12,Group stage,Stoke,14.0,Other,1,7th or lower
+EL,2011/12,Group stage,Fulham,9.0,Other,1,7th or lower
+EL,2011/12,Group stage,Stoke,14.0,Other,0,7th or lower
+EL,2011/12,Group stage,Tottenham,4.0,Other,3,Top 6 finish
+EL,2011/12,Group stage,Birmingham,,Other,3,Outside PL
+EL,2011/12,Round of 32,Stoke,14.0,Spain,0,7th or lower
+EL,2011/12,Round of 32,Man United,2.0,Other,3,Top 6 finish
+EL,2011/12,Round of 32,Man City,1.0,Other,3,Top 6 finish
+EL,2011/12,Round of 32,Man City,1.0,Other,3,Top 6 finish
+EL,2011/12,Round of 32,Stoke,14.0,Spain,0,7th or lower
+EL,2011/12,Round of 32,Man United,2.0,Other,0,Top 6 finish
+EL,2011/12,Round of 16,Man United,2.0,Spain,0,Top 6 finish
+EL,2011/12,Round of 16,Man City,1.0,Other,0,Top 6 finish
+EL,2011/12,Round of 16,Man United,2.0,Spain,0,Top 6 finish
+EL,2011/12,Round of 16,Man City,1.0,Other,3,Top 6 finish
+EL,2012/13,Group stage,Newcastle,16.0,Other,1,7th or lower
+EL,2012/13,Group stage,Liverpool,7.0,Other,3,7th or lower
+EL,2012/13,Group stage,Tottenham,5.0,Italy,1,Top 6 finish
+EL,2012/13,Group stage,Newcastle,16.0,France,3,7th or lower
+EL,2012/13,Group stage,Liverpool,7.0,Italy,0,7th or lower
+EL,2012/13,Group stage,Tottenham,5.0,Other,1,Top 6 finish
+EL,2012/13,Group stage,Liverpool,7.0,Other,3,7th or lower
+EL,2012/13,Group stage,Tottenham,5.0,Other,1,Top 6 finish
+EL,2012/13,Group stage,Newcastle,16.0,Other,3,7th or lower
+EL,2012/13,Group stage,Liverpool,7.0,Other,0,7th or lower
+EL,2012/13,Group stage,Tottenham,5.0,Other,3,Top 6 finish
+EL,2012/13,Group stage,Newcastle,16.0,Other,1,7th or lower
+EL,2012/13,Group stage,Newcastle,16.0,Other,1,7th or lower
+EL,2012/13,Group stage,Liverpool,7.0,Other,1,7th or lower
+EL,2012/13,Group stage,Tottenham,5.0,Italy,1,Top 6 finish
+EL,2012/13,Group stage,Liverpool,7.0,Italy,3,7th or lower
+EL,2012/13,Group stage,Tottenham,5.0,Other,3,Top 6 finish
+EL,2012/13,Group stage,Newcastle,16.0,France,0,7th or lower
+EL,2012/13,Round of 32,Tottenham,5.0,France,3,Top 6 finish
+EL,2012/13,Round of 32,Chelsea,3.0,Other,3,Top 6 finish
+EL,2012/13,Round of 32,Liverpool,7.0,Other,0,7th or lower
+EL,2012/13,Round of 32,Newcastle,16.0,Other,1,7th or lower
+EL,2012/13,Round of 32,Liverpool,7.0,Other,3,7th or lower
+EL,2012/13,Round of 32,Tottenham,5.0,France,1,Top 6 finish
+EL,2012/13,Round of 32,Newcastle,16.0,Other,3,7th or lower
+EL,2012/13,Round of 32,Chelsea,3.0,Other,1,Top 6 finish
+EL,2012/13,Round of 16,Newcastle,16.0,Other,1,7th or lower
+EL,2012/13,Round of 16,Chelsea,3.0,Other,0,Top 6 finish
+EL,2012/13,Round of 16,Tottenham,5.0,Italy,3,Top 6 finish
+EL,2012/13,Round of 16,Tottenham,5.0,Italy,0,Top 6 finish
+EL,2012/13,Round of 16,Chelsea,3.0,Other,3,Top 6 finish
+EL,2012/13,Round of 16,Newcastle,16.0,Other,3,7th or lower
+EL,2012/13,Quarter-finals,Chelsea,3.0,Other,3,Top 6 finish
+EL,2012/13,Quarter-finals,Newcastle,16.0,Other,0,7th or lower
+EL,2012/13,Quarter-finals,Tottenham,5.0,Other,1,Top 6 finish
+EL,2012/13,Quarter-finals,Chelsea,3.0,Other,0,Top 6 finish
+EL,2012/13,Quarter-finals,Newcastle,16.0,Other,1,7th or lower
+EL,2012/13,Quarter-finals,Tottenham,5.0,Other,1,Top 6 finish
+EL,2012/13,Semi-finals,Chelsea,3.0,Other,3,Top 6 finish
+EL,2012/13,Semi-finals,Chelsea,3.0,Other,3,Top 6 finish
+EL,2012/13,Final,Chelsea,3.0,Other,3,Top 6 finish
+EL,2013/14,Group stage,Wigan,,Other,1,Outside PL
+EL,2013/14,Group stage,Swansea,12.0,Spain,3,7th or lower
+EL,2013/14,Group stage,Tottenham,6.0,Other,3,Top 6 finish
+EL,2013/14,Group stage,Tottenham,6.0,Other,3,Top 6 finish
+EL,2013/14,Group stage,Swansea,12.0,Other,3,7th or lower
+EL,2013/14,Group stage,Wigan,,Other,3,Outside PL
+EL,2013/14,Group stage,Tottenham,6.0,Other,3,Top 6 finish
+EL,2013/14,Group stage,Swansea,12.0,Other,1,7th or lower
+EL,2013/14,Group stage,Wigan,,Other,1,Outside PL
+EL,2013/14,Group stage,Swansea,12.0,Other,1,7th or lower
+EL,2013/14,Group stage,Tottenham,6.0,Other,3,Top 6 finish
+EL,2013/14,Group stage,Wigan,,Other,0,Outside PL
+EL,2013/14,Group stage,Tottenham,6.0,Other,3,Top 6 finish
+EL,2013/14,Group stage,Swansea,12.0,Spain,0,7th or lower
+EL,2013/14,Group stage,Wigan,,Other,0,Outside PL
+EL,2013/14,Group stage,Wigan,,Other,0,Outside PL
+EL,2013/14,Group stage,Tottenham,6.0,Other,3,Top 6 finish
+EL,2013/14,Group stage,Swansea,12.0,Other,0,7th or lower
+EL,2013/14,Round of 32,Tottenham,6.0,Other,0,Top 6 finish
+EL,2013/14,Round of 32,Swansea,12.0,Italy,1,7th or lower
+EL,2013/14,Round of 32,Tottenham,6.0,Other,3,Top 6 finish
+EL,2013/14,Round of 32,Swansea,12.0,Italy,0,7th or lower
+EL,2013/14,Round of 16,Tottenham,6.0,Other,0,Top 6 finish
+EL,2013/14,Round of 16,Tottenham,6.0,Other,1,Top 6 finish
+EL,2014/15,Group stage,Tottenham,5.0,Other,1,Top 6 finish
+EL,2014/15,Group stage,Everton,11.0,Germany,3,7th or lower
+EL,2014/15,Group stage,Everton,11.0,Other,1,7th or lower
+EL,2014/15,Group stage,Tottenham,5.0,Other,1,Top 6 finish
+EL,2014/15,Group stage,Everton,11.0,France,1,7th or lower
+EL,2014/15,Group stage,Tottenham,5.0,Other,3,Top 6 finish
+EL,2014/15,Group stage,Tottenham,5.0,Other,3,Top 6 finish
+EL,2014/15,Group stage,Everton,11.0,France,3,7th or lower
+EL,2014/15,Group stage,Everton,11.0,Germany,3,7th or lower
+EL,2014/15,Group stage,Tottenham,5.0,Other,3,Top 6 finish
+EL,2014/15,Group stage,Tottenham,5.0,Other,0,Top 6 finish
+EL,2014/15,Group stage,Everton,11.0,Other,0,7th or lower
+EL,2014/15,Round of 32,Everton,11.0,Other,3,7th or lower
+EL,2014/15,Round of 32,Liverpool,6.0,Other,3,Top 6 finish
+EL,2014/15,Round of 32,Tottenham,5.0,Italy,1,Top 6 finish
+EL,2014/15,Round of 32,Tottenham,5.0,Italy,0,Top 6 finish
+EL,2014/15,Round of 32,Liverpool,6.0,Other,0,Top 6 finish
+EL,2014/15,Round of 32,Everton,11.0,Other,3,7th or lower
+EL,2014/15,Round of 16,Everton,11.0,Other,3,7th or lower
+EL,2014/15,Round of 16,Everton,11.0,Other,0,7th or lower
+EL,2015/16,Group stage,Liverpool,8.0,France,1,7th or lower
+EL,2015/16,Group stage,Tottenham,3.0,Other,3,Top 6 finish
+EL,2015/16,Group stage,Tottenham,3.0,France,1,Top 6 finish
+EL,2015/16,Group stage,Liverpool,8.0,Other,1,7th or lower
+EL,2015/16,Group stage,Tottenham,3.0,Other,0,Top 6 finish
+EL,2015/16,Group stage,Liverpool,8.0,Other,1,7th or lower
+EL,2015/16,Group stage,Tottenham,3.0,Other,3,Top 6 finish
+EL,2015/16,Group stage,Liverpool,8.0,Other,3,7th or lower
+EL,2015/16,Group stage,Liverpool,8.0,France,3,7th or lower
+EL,2015/16,Group stage,Tottenham,3.0,Other,3,Top 6 finish
+EL,2015/16,Group stage,Liverpool,8.0,Other,1,7th or lower
+EL,2015/16,Group stage,Tottenham,3.0,France,3,Top 6 finish
+EL,2015/16,Round of 32,Tottenham,3.0,Italy,1,Top 6 finish
+EL,2015/16,Round of 32,Man United,5.0,Other,0,Top 6 finish
+EL,2015/16,Round of 32,Liverpool,8.0,Germany,1,7th or lower
+EL,2015/16,Round of 32,Liverpool,8.0,Germany,3,7th or lower
+EL,2015/16,Round of 32,Man United,5.0,Other,3,Top 6 finish
+EL,2015/16,Round of 32,Tottenham,3.0,Italy,3,Top 6 finish
+EL,2015/16,Round of 16,Tottenham,3.0,Germany,0,Top 6 finish
+EL,2015/16,Round of 16,Liverpool,8.0,Other,3,7th or lower
+EL,2015/16,Round of 16,Man United,5.0,Other,0,Top 6 finish
+EL,2015/16,Round of 16,Tottenham,3.0,Germany,0,Top 6 finish
+EL,2015/16,Round of 16,Man United,5.0,Other,1,Top 6 finish
+EL,2015/16,Round of 16,Liverpool,8.0,Other,1,7th or lower
+EL,2015/16,Quarter-finals,Liverpool,8.0,Germany,1,7th or lower
+EL,2015/16,Quarter-finals,Liverpool,8.0,Germany,3,7th or lower
+EL,2015/16,Semi-finals,Liverpool,8.0,Spain,0,7th or lower
+EL,2015/16,Semi-finals,Liverpool,8.0,Spain,3,7th or lower
+EL,2015/16,Final,Liverpool,8.0,Spain,0,7th or lower
+EL,2016/17,Group stage,Man United,6.0,Other,0,Top 6 finish
+EL,2016/17,Group stage,Southampton,8.0,Other,3,7th or lower
+EL,2016/17,Group stage,Southampton,8.0,Other,1,7th or lower
+EL,2016/17,Group stage,Man United,6.0,Other,3,Top 6 finish
+EL,2016/17,Group stage,Southampton,8.0,Italy,0,7th or lower
+EL,2016/17,Group stage,Man United,6.0,Other,3,Top 6 finish
+EL,2016/17,Group stage,Southampton,8.0,Italy,3,7th or lower
+EL,2016/17,Group stage,Man United,6.0,Other,0,Top 6 finish
+EL,2016/17,Group stage,Southampton,8.0,Other,0,7th or lower
+EL,2016/17,Group stage,Man United,6.0,Other,3,Top 6 finish
+EL,2016/17,Group stage,Southampton,8.0,Other,1,7th or lower
+EL,2016/17,Group stage,Man United,6.0,Other,3,Top 6 finish
+EL,2016/17,Round of 32,Tottenham,2.0,Other,0,Top 6 finish
+EL,2016/17,Round of 32,Man United,6.0,France,3,Top 6 finish
+EL,2016/17,Round of 32,Man United,6.0,France,3,Top 6 finish
+EL,2016/17,Round of 32,Tottenham,2.0,Other,1,Top 6 finish
+EL,2016/17,Round of 16,Man United,6.0,Other,1,Top 6 finish
+EL,2016/17,Round of 16,Man United,6.0,Other,3,Top 6 finish
+EL,2016/17,Quarter-finals,Man United,6.0,Other,1,Top 6 finish
+EL,2016/17,Quarter-finals,Man United,6.0,Other,3,Top 6 finish
+EL,2016/17,Semi-finals,Man United,6.0,Spain,3,Top 6 finish
+EL,2016/17,Semi-finals,Man United,6.0,Spain,1,Top 6 finish
+EL,2016/17,Final,Man United,6.0,Other,3,Top 6 finish
+EL,2017/18,Group stage,Everton,8.0,Italy,0,7th or lower
+EL,2017/18,Group stage,Arsenal,6.0,Germany,3,Top 6 finish
+EL,2017/18,Group stage,Arsenal,6.0,Other,3,Top 6 finish
+EL,2017/18,Group stage,Everton,8.0,Other,1,7th or lower
+EL,2017/18,Group stage,Arsenal,6.0,Other,3,Top 6 finish
+EL,2017/18,Group stage,Everton,8.0,France,0,7th or lower
+EL,2017/18,Group stage,Everton,8.0,France,0,7th or lower
+EL,2017/18,Group stage,Arsenal,6.0,Other,1,Top 6 finish
+EL,2017/18,Group stage,Arsenal,6.0,Germany,0,Top 6 finish
+EL,2017/18,Group stage,Everton,8.0,Italy,0,7th or lower
+EL,2017/18,Group stage,Everton,8.0,Other,3,7th or lower
+EL,2017/18,Group stage,Arsenal,6.0,Other,3,Top 6 finish
+EL,2017/18,Round of 32,Arsenal,6.0,Other,3,Top 6 finish
+EL,2017/18,Round of 32,Arsenal,6.0,Other,0,Top 6 finish
+EL,2017/18,Round of 16,Arsenal,6.0,Italy,3,Top 6 finish
+EL,2017/18,Round of 16,Arsenal,6.0,Italy,3,Top 6 finish
+EL,2017/18,Quarter-finals,Arsenal,6.0,Other,3,Top 6 finish
+EL,2017/18,Quarter-finals,Arsenal,6.0,Other,1,Top 6 finish
+EL,2017/18,Semi-finals,Arsenal,6.0,Spain,1,Top 6 finish
+EL,2017/18,Semi-finals,Arsenal,6.0,Spain,0,Top 6 finish
+EL,2018/19,Group stage,Chelsea,3.0,Other,3,Top 6 finish
+EL,2018/19,Group stage,Arsenal,5.0,Other,3,Top 6 finish
+EL,2018/19,Group stage,Chelsea,3.0,Other,3,Top 6 finish
+EL,2018/19,Group stage,Arsenal,5.0,Other,3,Top 6 finish
+EL,2018/19,Group stage,Arsenal,5.0,Other,3,Top 6 finish
+EL,2018/19,Group stage,Chelsea,3.0,Other,3,Top 6 finish
+EL,2018/19,Group stage,Arsenal,5.0,Other,1,Top 6 finish
+EL,2018/19,Group stage,Chelsea,3.0,Other,3,Top 6 finish
+EL,2018/19,Group stage,Arsenal,5.0,Other,3,Top 6 finish
+EL,2018/19,Group stage,Chelsea,3.0,Other,3,Top 6 finish
+EL,2018/19,Group stage,Chelsea,3.0,Other,1,Top 6 finish
+EL,2018/19,Group stage,Arsenal,5.0,Other,3,Top 6 finish
+EL,2018/19,Round of 32,Arsenal,5.0,Other,0,Top 6 finish
+EL,2018/19,Round of 32,Chelsea,3.0,Other,3,Top 6 finish
+EL,2018/19,Round of 32,Arsenal,5.0,Other,3,Top 6 finish
+EL,2018/19,Round of 32,Chelsea,3.0,Other,3,Top 6 finish
+EL,2018/19,Round of 16,Arsenal,5.0,France,0,Top 6 finish
+EL,2018/19,Round of 16,Chelsea,3.0,Other,3,Top 6 finish
+EL,2018/19,Round of 16,Chelsea,3.0,Other,3,Top 6 finish
+EL,2018/19,Round of 16,Arsenal,5.0,France,3,Top 6 finish
+EL,2018/19,Quarter-finals,Arsenal,5.0,Italy,3,Top 6 finish
+EL,2018/19,Quarter-finals,Chelsea,3.0,Other,3,Top 6 finish
+EL,2018/19,Quarter-finals,Chelsea,3.0,Other,3,Top 6 finish
+EL,2018/19,Quarter-finals,Arsenal,5.0,Italy,3,Top 6 finish
+EL,2018/19,Semi-finals,Arsenal,5.0,Spain,3,Top 6 finish
+EL,2018/19,Semi-finals,Chelsea,3.0,Germany,1,Top 6 finish
+EL,2018/19,Semi-finals,Chelsea,3.0,Germany,1,Top 6 finish
+EL,2018/19,Semi-finals,Arsenal,5.0,Spain,3,Top 6 finish
+EL,2018/19,Final,Chelsea,3.0,Other,3,Top 6 finish
+EL,2018/19,Final,Arsenal,5.0,Other,0,Top 6 finish
+EL,2019/20,Group stage,Arsenal,8.0,Germany,3,7th or lower
+EL,2019/20,Group stage,Wolves,7.0,Other,0,7th or lower
+EL,2019/20,Group stage,Man United,3.0,Other,3,Top 6 finish
+EL,2019/20,Group stage,Man United,3.0,Other,1,Top 6 finish
+EL,2019/20,Group stage,Wolves,7.0,Other,3,7th or lower
+EL,2019/20,Group stage,Arsenal,8.0,Other,3,7th or lower
+EL,2019/20,Group stage,Man United,3.0,Other,3,Top 6 finish
+EL,2019/20,Group stage,Wolves,7.0,Other,3,7th or lower
+EL,2019/20,Group stage,Arsenal,8.0,Other,3,7th or lower
+EL,2019/20,Group stage,Arsenal,8.0,Other,1,7th or lower
+EL,2019/20,Group stage,Wolves,7.0,Other,3,7th or lower
+EL,2019/20,Group stage,Man United,3.0,Other,3,Top 6 finish
+EL,2019/20,Group stage,Wolves,7.0,Other,1,7th or lower
+EL,2019/20,Group stage,Arsenal,8.0,Germany,0,7th or lower
+EL,2019/20,Group stage,Man United,3.0,Other,0,Top 6 finish
+EL,2019/20,Group stage,Arsenal,8.0,Other,1,7th or lower
+EL,2019/20,Group stage,Wolves,7.0,Other,3,7th or lower
+EL,2019/20,Group stage,Man United,3.0,Other,3,Top 6 finish
+EL,2019/20,Round of 32,Man United,3.0,Other,1,Top 6 finish
+EL,2019/20,Round of 32,Wolves,7.0,Spain,3,7th or lower
+EL,2019/20,Round of 32,Arsenal,8.0,Other,3,7th or lower
+EL,2019/20,Round of 32,Wolves,7.0,Spain,0,7th or lower
+EL,2019/20,Round of 32,Arsenal,8.0,Other,0,7th or lower
+EL,2019/20,Round of 32,Man United,3.0,Other,3,Top 6 finish
+EL,2019/20,Round of 16,Man United,3.0,Other,3,Top 6 finish
+EL,2019/20,Round of 16,Wolves,7.0,Other,1,7th or lower
+EL,2019/20,Round of 16,Man United,3.0,Other,3,Top 6 finish
+EL,2019/20,Round of 16,Wolves,7.0,Other,3,7th or lower
+EL,2019/20,Quarter-finals,Man United,3.0,Other,3,Top 6 finish
+EL,2019/20,Quarter-finals,Wolves,7.0,Spain,0,7th or lower
+EL,2019/20,Semi-finals,Man United,3.0,Spain,0,Top 6 finish
+EL,2025/26,League phase,Nott'm Forest,16.0,Spain,1,7th or lower
+EL,2025/26,League phase,Aston Villa,4.0,Italy,3,Top 6 finish
+EL,2025/26,League phase,Nott'm Forest,16.0,Other,0,7th or lower
+EL,2025/26,League phase,Aston Villa,4.0,Other,3,Top 6 finish
+EL,2025/26,League phase,Aston Villa,4.0,Other,0,Top 6 finish
+EL,2025/26,League phase,Nott'm Forest,16.0,Other,3,7th or lower
+EL,2025/26,League phase,Nott'm Forest,16.0,Other,1,7th or lower
+EL,2025/26,League phase,Aston Villa,4.0,Other,3,Top 6 finish
+EL,2025/26,League phase,Aston Villa,4.0,Other,3,Top 6 finish
+EL,2025/26,League phase,Nott'm Forest,16.0,Other,3,7th or lower
+EL,2025/26,League phase,Nott'm Forest,16.0,Other,3,7th or lower
+EL,2025/26,League phase,Aston Villa,4.0,Other,3,Top 6 finish
+EL,2025/26,League phase,Nott'm Forest,16.0,Other,0,7th or lower
+EL,2025/26,League phase,Aston Villa,4.0,Other,3,Top 6 finish
+EL,2025/26,League phase,Aston Villa,4.0,Other,3,Top 6 finish
+EL,2025/26,League phase,Nott'm Forest,16.0,Other,3,7th or lower
+EL,2025/26,Knockout phase play-offs,Nott'm Forest,16.0,Other,3,7th or lower
+EL,2025/26,Knockout phase play-offs,Nott'm Forest,16.0,Other,0,7th or lower
+EL,2025/26,Round of 16,Aston Villa,4.0,France,3,Top 6 finish
+EL,2025/26,Round of 16,Nott'm Forest,16.0,Other,0,7th or lower
+EL,2025/26,Round of 16,Nott'm Forest,16.0,Other,3,7th or lower
+EL,2025/26,Round of 16,Aston Villa,4.0,France,3,Top 6 finish
+EL,2025/26,Quarter-finals,Nott'm Forest,16.0,Other,1,7th or lower
+EL,2025/26,Quarter-finals,Aston Villa,4.0,Italy,3,Top 6 finish
+EL,2025/26,Quarter-finals,Aston Villa,4.0,Italy,3,Top 6 finish
+EL,2025/26,Quarter-finals,Nott'm Forest,16.0,Other,3,7th or lower
+EL,2025/26,Semi-finals,Nott'm Forest,16.0,Other,3,7th or lower
+EL,2025/26,Semi-finals,Aston Villa,4.0,Other,0,Top 6 finish
+EL,2025/26,Semi-finals,Aston Villa,4.0,Other,3,Top 6 finish
+EL,2025/26,Semi-finals,Nott'm Forest,16.0,Other,0,7th or lower
+EL,2025/26,Final,Aston Villa,4.0,Germany,3,Top 6 finish
+UECL,2025/26,League phase,Crystal Palace,15.0,Other,3,7th or lower
+UECL,2025/26,League phase,Crystal Palace,15.0,Other,0,7th or lower
+UECL,2025/26,League phase,Crystal Palace,15.0,Other,3,7th or lower
+UECL,2025/26,League phase,Crystal Palace,15.0,France,0,7th or lower
+UECL,2025/26,League phase,Crystal Palace,15.0,Other,3,7th or lower
+UECL,2025/26,League phase,Crystal Palace,15.0,Other,1,7th or lower
+UECL,2025/26,Knockout phase play-offs,Crystal Palace,15.0,Other,1,7th or lower
+UECL,2025/26,Knockout phase play-offs,Crystal Palace,15.0,Other,3,7th or lower
+UECL,2025/26,Round of 16,Crystal Palace,15.0,Other,1,7th or lower
+UECL,2025/26,Round of 16,Crystal Palace,15.0,Other,3,7th or lower
+UECL,2025/26,Quarter-finals,Crystal Palace,15.0,Italy,3,7th or lower
+UECL,2025/26,Quarter-finals,Crystal Palace,15.0,Italy,0,7th or lower
+UECL,2025/26,Semi-finals,Crystal Palace,15.0,Other,3,7th or lower
+UECL,2025/26,Semi-finals,Crystal Palace,15.0,Other,3,7th or lower
+UECL,2025/26,Final,Crystal Palace,15.0,Spain,3,7th or lower
+EL,2020/21,Group B,Arsenal,8.0,Other,3,7th or lower
+EL,2020/21,Group B,Arsenal,8.0,Other,3,7th or lower
+EL,2020/21,Group B,Arsenal,8.0,Other,3,7th or lower
+EL,2020/21,Group B,Arsenal,8.0,Other,3,7th or lower
+EL,2020/21,Group B,Arsenal,8.0,Other,3,7th or lower
+EL,2020/21,Group B,Arsenal,8.0,Other,3,7th or lower
+EL,2020/21,Gruppe G,Leicester,5.0,Other,3,Top 6 finish
+EL,2020/21,Gruppe G,Leicester,5.0,Other,3,Top 6 finish
+EL,2020/21,Gruppe G,Leicester,5.0,Other,3,Top 6 finish
+EL,2020/21,Gruppe G,Leicester,5.0,Other,1,Top 6 finish
+EL,2020/21,Gruppe G,Leicester,5.0,Other,0,Top 6 finish
+EL,2020/21,Gruppe G,Leicester,5.0,Other,3,Top 6 finish
+EL,2020/21,Gruppe J,Tottenham,7.0,Other,3,7th or lower
+EL,2020/21,Gruppe J,Tottenham,7.0,Other,0,7th or lower
+EL,2020/21,Gruppe J,Tottenham,7.0,Other,3,7th or lower
+EL,2020/21,Gruppe J,Tottenham,7.0,Other,3,7th or lower
+EL,2020/21,Gruppe J,Tottenham,7.0,Other,1,7th or lower
+EL,2020/21,Gruppe J,Tottenham,7.0,Other,3,7th or lower
+EL,2020/21,Sechzehntelfinale,Tottenham,7.0,Other,3,7th or lower
+EL,2020/21,Sechzehntelfinale,Man United,2.0,Spain,3,Top 6 finish
+EL,2020/21,Sechzehntelfinale,Leicester,5.0,Other,1,Top 6 finish
+EL,2020/21,Sechzehntelfinale,Arsenal,8.0,Other,1,7th or lower
+EL,2020/21,Sechzehntelfinale,Tottenham,7.0,Other,3,7th or lower
+EL,2020/21,Sechzehntelfinale,Arsenal,8.0,Other,3,7th or lower
+EL,2020/21,Sechzehntelfinale,Man United,2.0,Spain,1,Top 6 finish
+EL,2020/21,Sechzehntelfinale,Leicester,5.0,Other,0,Top 6 finish
+EL,2020/21,Round of 16,Man United,2.0,Italy,1,Top 6 finish
+EL,2020/21,Round of 16,Arsenal,8.0,Other,3,7th or lower
+EL,2020/21,Round of 16,Tottenham,7.0,Other,3,7th or lower
+EL,2020/21,Round of 16,Arsenal,8.0,Other,0,7th or lower
+EL,2020/21,Round of 16,Tottenham,7.0,Other,0,7th or lower
+EL,2020/21,Round of 16,Man United,2.0,Italy,3,Top 6 finish
+EL,2020/21,Quarterfinals,Man United,2.0,Spain,3,Top 6 finish
+EL,2020/21,Quarterfinals,Arsenal,8.0,Other,1,7th or lower
+EL,2020/21,Quarterfinals,Man United,2.0,Spain,3,Top 6 finish
+EL,2020/21,Quarterfinals,Arsenal,8.0,Other,3,7th or lower
+EL,2020/21,Semifinals,Man United,2.0,Italy,3,Top 6 finish
+EL,2020/21,Semifinals,Arsenal,8.0,Spain,0,7th or lower
+EL,2020/21,Semifinals,Man United,2.0,Italy,0,Top 6 finish
+EL,2020/21,Semifinals,Arsenal,8.0,Spain,1,7th or lower
+EL,2020/21,Final,Man United,2.0,Spain,1,Top 6 finish
+EL,2021/22,Group C,Leicester,8.0,Italy,1,7th or lower
+EL,2021/22,Group C,Leicester,8.0,Other,0,7th or lower
+EL,2021/22,Group C,Leicester,8.0,Other,3,7th or lower
+EL,2021/22,Group C,Leicester,8.0,Other,1,7th or lower
+EL,2021/22,Group C,Leicester,8.0,Other,3,7th or lower
+EL,2021/22,Group C,Leicester,8.0,Italy,0,7th or lower
+EL,2021/22,Gruppe H,West Ham,7.0,Other,3,7th or lower
+EL,2021/22,Gruppe H,West Ham,7.0,Other,3,7th or lower
+EL,2021/22,Gruppe H,West Ham,7.0,Other,3,7th or lower
+EL,2021/22,Gruppe H,West Ham,7.0,Other,1,7th or lower
+EL,2021/22,Gruppe H,West Ham,7.0,Other,3,7th or lower
+EL,2021/22,Gruppe H,West Ham,7.0,Other,0,7th or lower
+EL,2021/22,Round of 16,West Ham,7.0,Spain,0,7th or lower
+EL,2021/22,Round of 16,West Ham,7.0,Spain,3,7th or lower
+EL,2021/22,Quarterfinals,West Ham,7.0,France,1,7th or lower
+EL,2021/22,Quarterfinals,West Ham,7.0,France,3,7th or lower
+EL,2021/22,Semifinals,West Ham,7.0,Germany,0,7th or lower
+EL,2021/22,Semifinals,West Ham,7.0,Germany,0,7th or lower
+UECL,2021/22,Gruppe G,Tottenham,4.0,France,1,Top 6 finish
+UECL,2021/22,Gruppe G,Tottenham,4.0,Other,3,Top 6 finish
+UECL,2021/22,Gruppe G,Tottenham,4.0,Other,0,Top 6 finish
+UECL,2021/22,Gruppe G,Tottenham,4.0,Other,3,Top 6 finish
+UECL,2021/22,Gruppe G,Tottenham,4.0,Other,0,Top 6 finish
+UECL,2021/22,Gruppe G,Tottenham,4.0,France,0,Top 6 finish
+UECL,2021/22,Playoffs,Leicester,8.0,Other,3,7th or lower
+UECL,2021/22,Playoffs,Leicester,8.0,Other,3,7th or lower
+UECL,2021/22,Round of 16,Leicester,8.0,France,3,7th or lower
+UECL,2021/22,Round of 16,Leicester,8.0,France,0,7th or lower
+UECL,2021/22,Quarterfinals,Leicester,8.0,Other,1,7th or lower
+UECL,2021/22,Quarterfinals,Leicester,8.0,Other,3,7th or lower
+UECL,2021/22,Semifinals,Leicester,8.0,Italy,1,7th or lower
+UECL,2021/22,Semifinals,Leicester,8.0,Italy,0,7th or lower
+EL,2022/23,Group A,Arsenal,2.0,Other,3,Top 6 finish
+EL,2022/23,Group A,Arsenal,2.0,Other,3,Top 6 finish
+EL,2022/23,Group A,Arsenal,2.0,Other,3,Top 6 finish
+EL,2022/23,Group A,Arsenal,2.0,Other,3,Top 6 finish
+EL,2022/23,Group A,Arsenal,2.0,Other,0,Top 6 finish
+EL,2022/23,Group A,Arsenal,2.0,Other,3,Top 6 finish
+EL,2022/23,Group E,Man United,3.0,Spain,0,Top 6 finish
+EL,2022/23,Group E,Man United,3.0,Other,3,Top 6 finish
+EL,2022/23,Group E,Man United,3.0,Other,3,Top 6 finish
+EL,2022/23,Group E,Man United,3.0,Other,3,Top 6 finish
+EL,2022/23,Group E,Man United,3.0,Other,3,Top 6 finish
+EL,2022/23,Group E,Man United,3.0,Spain,3,Top 6 finish
+EL,2022/23,Playoffs,Man United,3.0,Spain,1,Top 6 finish
+EL,2022/23,Playoffs,Man United,3.0,Spain,3,Top 6 finish
+EL,2022/23,Round of 16,Arsenal,2.0,Other,1,Top 6 finish
+EL,2022/23,Round of 16,Man United,3.0,Spain,3,Top 6 finish
+EL,2022/23,Round of 16,Man United,3.0,Spain,3,Top 6 finish
+EL,2022/23,Round of 16,Arsenal,2.0,Other,1,Top 6 finish
+EL,2022/23,Quarterfinals,Man United,3.0,Spain,1,Top 6 finish
+EL,2022/23,Quarterfinals,Man United,3.0,Spain,0,Top 6 finish
+UECL,2022/23,Group B,West Ham,14.0,Other,3,7th or lower
+UECL,2022/23,Group B,West Ham,14.0,Other,3,7th or lower
+UECL,2022/23,Group B,West Ham,14.0,Other,3,7th or lower
+UECL,2022/23,Group B,West Ham,14.0,Other,3,7th or lower
+UECL,2022/23,Group B,West Ham,14.0,Other,3,7th or lower
+UECL,2022/23,Group B,West Ham,14.0,Other,3,7th or lower
+UECL,2022/23,Round of 16,West Ham,14.0,Other,3,7th or lower
+UECL,2022/23,Round of 16,West Ham,14.0,Other,3,7th or lower
+UECL,2022/23,Quarterfinals,West Ham,14.0,Other,1,7th or lower
+UECL,2022/23,Quarterfinals,West Ham,14.0,Other,3,7th or lower
+UECL,2022/23,Semifinals,West Ham,14.0,Other,3,7th or lower
+UECL,2022/23,Semifinals,West Ham,14.0,Other,3,7th or lower
+UECL,2022/23,Final,West Ham,14.0,Italy,3,7th or lower
+EL,2023/24,Group A,West Ham,9.0,Other,3,7th or lower
+EL,2023/24,Group A,West Ham,9.0,Germany,3,7th or lower
+EL,2023/24,Group A,West Ham,9.0,Other,0,7th or lower
+EL,2023/24,Group A,West Ham,9.0,Other,3,7th or lower
+EL,2023/24,Group A,West Ham,9.0,Other,3,7th or lower
+EL,2023/24,Group A,West Ham,9.0,Germany,3,7th or lower
+EL,2023/24,Group B,Brighton,11.0,Other,0,7th or lower
+EL,2023/24,Group B,Brighton,11.0,France,1,7th or lower
+EL,2023/24,Group B,Brighton,11.0,Other,3,7th or lower
+EL,2023/24,Group B,Brighton,11.0,Other,3,7th or lower
+EL,2023/24,Group B,Brighton,11.0,Other,3,7th or lower
+EL,2023/24,Group B,Brighton,11.0,France,3,7th or lower
+EL,2023/24,Group E,Liverpool,3.0,Other,3,Top 6 finish
+EL,2023/24,Group E,Liverpool,3.0,Other,3,Top 6 finish
+EL,2023/24,Group E,Liverpool,3.0,France,3,Top 6 finish
+EL,2023/24,Group E,Liverpool,3.0,France,0,Top 6 finish
+EL,2023/24,Group E,Liverpool,3.0,Other,3,Top 6 finish
+EL,2023/24,Group E,Liverpool,3.0,Other,0,Top 6 finish
+EL,2023/24,Round of 16,Liverpool,3.0,Other,3,Top 6 finish
+EL,2023/24,Round of 16,Brighton,11.0,Italy,0,7th or lower
+EL,2023/24,Round of 16,West Ham,9.0,Germany,0,7th or lower
+EL,2023/24,Round of 16,West Ham,9.0,Germany,3,7th or lower
+EL,2023/24,Round of 16,Liverpool,3.0,Other,3,Top 6 finish
+EL,2023/24,Round of 16,Brighton,11.0,Italy,3,7th or lower
+EL,2023/24,Quarterfinals,Liverpool,3.0,Italy,0,Top 6 finish
+EL,2023/24,Quarterfinals,West Ham,9.0,Germany,0,7th or lower
+EL,2023/24,Quarterfinals,Liverpool,3.0,Italy,3,Top 6 finish
+EL,2023/24,Quarterfinals,West Ham,9.0,Germany,1,7th or lower
+UECL,2023/24,Group E,Aston Villa,4.0,Other,0,Top 6 finish
+UECL,2023/24,Group E,Aston Villa,4.0,Other,3,Top 6 finish
+UECL,2023/24,Group E,Aston Villa,4.0,Other,3,Top 6 finish
+UECL,2023/24,Group E,Aston Villa,4.0,Other,3,Top 6 finish
+UECL,2023/24,Group E,Aston Villa,4.0,Other,3,Top 6 finish
+UECL,2023/24,Group E,Aston Villa,4.0,Other,1,Top 6 finish
+UECL,2023/24,Round of 16,Aston Villa,4.0,Other,1,Top 6 finish
+UECL,2023/24,Round of 16,Aston Villa,4.0,Other,3,Top 6 finish
+UECL,2023/24,Quarterfinals,Aston Villa,4.0,France,3,Top 6 finish
+UECL,2023/24,Quarterfinals,Aston Villa,4.0,France,0,Top 6 finish
+UECL,2023/24,Semifinals,Aston Villa,4.0,Other,0,Top 6 finish
+UECL,2023/24,Semifinals,Aston Villa,4.0,Other,0,Top 6 finish
+EL,2024/25,League phase,Man United,15.0,Other,1,7th or lower
+EL,2024/25,League phase,Tottenham,17.0,Other,3,7th or lower
+EL,2024/25,League phase,Tottenham,17.0,Other,3,7th or lower
+EL,2024/25,League phase,Man United,15.0,Other,1,7th or lower
+EL,2024/25,League phase,Tottenham,17.0,Other,3,7th or lower
+EL,2024/25,League phase,Man United,15.0,Other,1,7th or lower
+EL,2024/25,League phase,Tottenham,17.0,Other,0,7th or lower
+EL,2024/25,League phase,Man United,15.0,Other,3,7th or lower
+EL,2024/25,League phase,Man United,15.0,Other,3,7th or lower
+EL,2024/25,League phase,Tottenham,17.0,Italy,1,7th or lower
+EL,2024/25,League phase,Man United,15.0,Other,3,7th or lower
+EL,2024/25,League phase,Tottenham,17.0,Other,1,7th or lower
+EL,2024/25,League phase,Tottenham,17.0,Germany,3,7th or lower
+EL,2024/25,League phase,Man United,15.0,Other,3,7th or lower
+EL,2024/25,League phase,Tottenham,17.0,Other,3,7th or lower
+EL,2024/25,League phase,Man United,15.0,Other,3,7th or lower
+EL,2024/25,Round of 16,Tottenham,17.0,Other,0,7th or lower
+EL,2024/25,Round of 16,Man United,15.0,Spain,1,7th or lower
+EL,2024/25,Round of 16,Tottenham,17.0,Other,3,7th or lower
+EL,2024/25,Round of 16,Man United,15.0,Spain,3,7th or lower
+EL,2024/25,Quarterfinals,Tottenham,17.0,Germany,1,7th or lower
+EL,2024/25,Quarterfinals,Man United,15.0,France,1,7th or lower
+EL,2024/25,Quarterfinals,Tottenham,17.0,Germany,3,7th or lower
+EL,2024/25,Quarterfinals,Man United,15.0,France,3,7th or lower
+EL,2024/25,Semifinals,Tottenham,17.0,Other,3,7th or lower
+EL,2024/25,Semifinals,Man United,15.0,Spain,3,7th or lower
+EL,2024/25,Semifinals,Tottenham,17.0,Other,3,7th or lower
+EL,2024/25,Semifinals,Man United,15.0,Spain,3,7th or lower
+EL,2024/25,Final,Tottenham,17.0,Other,3,7th or lower
+EL,2024/25,Final,Man United,15.0,Other,0,7th or lower
+UECL,2024/25,League phase,Chelsea,4.0,Other,3,Top 6 finish
+UECL,2024/25,League phase,Chelsea,4.0,Other,3,Top 6 finish
+UECL,2024/25,League phase,Chelsea,4.0,Other,3,Top 6 finish
+UECL,2024/25,League phase,Chelsea,4.0,Germany,3,Top 6 finish
+UECL,2024/25,League phase,Chelsea,4.0,Other,3,Top 6 finish
+UECL,2024/25,League phase,Chelsea,4.0,Other,3,Top 6 finish
+UECL,2024/25,Round of 16,Chelsea,4.0,Other,3,Top 6 finish
+UECL,2024/25,Round of 16,Chelsea,4.0,Other,3,Top 6 finish
+UECL,2024/25,Quarterfinals,Chelsea,4.0,Other,3,Top 6 finish
+UECL,2024/25,Quarterfinals,Chelsea,4.0,Other,0,Top 6 finish
+UECL,2024/25,Semifinals,Chelsea,4.0,Other,3,Top 6 finish
+UECL,2024/25,Semifinals,Chelsea,4.0,Other,3,Top 6 finish
+UECL,2024/25,Final,Chelsea,4.0,Spain,3,Top 6 finish
